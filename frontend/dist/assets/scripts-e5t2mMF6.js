@@ -1,0 +1,1 @@
+import{a as r}from"./request-Mkr1aHOb.js";function s(t){return r.get("/scripts/",{params:t})}function c(t){return r.get(`/scripts/${t}/`)}function n(t){return r.post(`/scripts/${t}/favorite/`)}function p(t,e){return r.get(`/scripts/${t}/reviews/`,{params:e})}function a(t,e){return r.post(`/scripts/${t}/reviews/`,e)}export{c as a,p as b,a as c,n as f,s as g};
